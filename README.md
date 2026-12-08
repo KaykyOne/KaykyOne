@@ -6,9 +6,9 @@
 
 **ARQUITETURA · ESTRATÉGIA · EXECUÇÃO**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://kayky.dev.br)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-B91C1C?style=for-the-badge)](https://www.linkedin.com/in/kaykyzioti/)
-[![Email](https://img.shields.io/badge/EMAIL-7F1D1D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaykyzioti@gmail.com)
+[![Portfolio](https://skillicons.dev/icons?i=vercel)](https://kayky.dev.br)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/kaykyzioti/)
+[![Email](https://skillicons.dev/icons?i=gmail)](mailto:kaykyzioti@gmail.com)
 
 ---
 
